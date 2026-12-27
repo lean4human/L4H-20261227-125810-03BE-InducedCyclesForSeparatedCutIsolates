@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-125810-03BE-InducedCyclesForSeparatedCutIsolates",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f29720d6fc473970d2225d305bd37617616a26442a5933d2889edced423f94af",
+      "source": {
+        "revision": "575f7a7b12a636c4e78e37785978256991883197",
+        "path": "README.md",
+        "sha256": "da71295e332fcdb3600129706aa8bee7f8a66ed2cb8cd7b292c29f596cdea576",
+        "authors": [
+          "Goran Radić",
+          "Gordana Radić",
+          "Aleksandra Tepeh"
+        ],
+        "locator": "Section 4, page 14, open question for the separated cut isolates",
+        "prior_credit": "Radić, Radić, and Tepeh derive the cut-degree conditions in Theorem 1 and use induced-side degree counts in Corollary 2 and Proposition 4. Henning, Joos, Löwenstein, and Sasse posed the general half-order induced-cycle bound. The separated case is the exact open question in the published passage."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite simple cubic graph of order $n$. Let $D$ be a minimum 1-limited dominating set of size $n/2+1$. This means each vertex outside $D$ has a neighbor in $D$, each vertex in $D$ has at most one neighbor outside it, and no smaller set has these properties. Assume the graph of edges between $D$ and its complement has precisely two isolated vertices $x,y$, both in $D$, and every other vertex has degree one. Assume $x$ and $y$ have no common neighbor in $D$. Must $G$ have a set $C$ of at least $n/2$ vertices such that every vertex of $G[C]$ has degree two?",
+          "title": "An induced union of cycles in the separated cubic domination case",
+          "value": "A checked resolution would finish the first remaining domination parameter in this analysis."
+        },
+        "zh": {
+          "statement": "设 $G$ 是有 $n$ 个顶点的有限简单三次图。令 $D$ 是大小为 $n/2+1$ 的最小一有限支配集。即 $D$ 外每个顶点在 $D$ 中有邻点，$D$ 内每个顶点在 $D$ 外至多有一个邻点，且没有满足这两条的更小集合。假设只保留 $D$ 与其补集之间的边时，恰有两个孤立点 $x,y$，均在 $D$ 中，其余顶点的度均为一。再假设 $x,y$ 在 $D$ 中没有共同邻点。是否必存在至少含 $n/2$ 个顶点的集合 $C$，使 $G[C]$ 中每个顶点的度都等于二？",
+          "title": "三次图分离支配情形下的诱导圈并",
+          "value": "内核核验的解答将完成该分析中第一个尚有缺口的支配参数。"
+        }
+      }
+    }
+  }
 }
