@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The isolates are distinct and have induced degree three in the dominating set. Finite handshaking makes the natural division by two exact. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "clause": "remaining-cubic-case",
+      "conclusion": "The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "definitions": "Induced degree counts adjacent vertices within the selected finset. The bipartite cut keeps precisely the edges between sides. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "dependencies": "I followed the claims from page fourteen to Corollary 2 and Proposition 4 and checked the frozen definitions and the finite graph premises. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "hypotheses": "The dominating set has size one more than half the order and the cut has exactly two isolated vertices in it. The other cut degrees equal one. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "nonvacuity": "I checked minimum sets in graphs of orders eight, ten and twelve using the two branches separately. A separated ten-vertex example satisfies the exact frozen premises in Lean. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "quantifiers": "The graph is finite and simple with all degrees exactly three, and the stated branch is quantified over any qualifying minimum set. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "scope_and_credit": "This claim matches the corresponding branch of the fixed paper by Radić, Radić and Tepeh. The conclusion asks whether an induced two-regular vertex set of size at least half the entire order exists in every separated configuration satisfying the minimum-set condition. The large induced set may use either part.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0c17657c1a47c8deeaaac040e85fb30df57cf12ea2855f5157629da31510cccd",
+  "repository": "lean4human/L4H-20261227-125810-03BE-InducedCyclesForSeparatedCutIsolates",
+  "reviewer_operation": "site-review-YUY8O3x_PCgkFlB51QEk0kRgc1WUXk5UxTy-u3klac4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the exact bilingual claims, the source and the Lean definitions. The assumptions impose a minimum set and all cut degrees. The branch condition and conclusion match the page fourteen paragraph. The frozen target asks for an arbitrary induced two-regular vertex set of size at least half the graph order under the specified separated-cut hypotheses. It permits a union of cycles. The original one-vertex deletion obstruction does not resolve this question. A ten-vertex Lean example has minimum dominating set of size six and a six-vertex induced cycle. The all-graphs quantifier remains open in this review.",
+  "source_digest": "da71295e332fcdb3600129706aa8bee7f8a66ed2cb8cd7b292c29f596cdea576",
+  "target_id": "proposition"
+}
